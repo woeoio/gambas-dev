@@ -14,22 +14,29 @@ Teaches an AI agent to create, edit, compile, run and debug Gambas projects usin
 - Gambas syntax cheat sheet and VB/VBA migration traps
 - Links to the official wiki (including Chinese `?l=zh` pages) and an on-demand page fetcher
 - Version compatibility and component declaration gotchas
+- From-scratch install runbooks: full IDE and compiler-only/headless (incl. UOS pinned-repo setup)
 
 ## Install
 
 ```bash
-npx skills add <owner>/<repo> --skill gambas-dev
+npx skills add woeoio/gambas-dev --skill gambas-dev
 ```
 
 Or with the SkillHub CLI (China mirror):
 
 ```bash
-skillhub install @<owner>/gambas-dev
+skillhub install @woeoio/gambas-dev
 ```
 
 ## Requirements
 
-The target machine needs `gambas3-dev-tools` and `gambas3-runtime` installed (Debian/Ubuntu/UOS). The skill itself is plain Markdown + Python scripts — no binaries, no network dependency at runtime.
+The target machine needs `gambas3-devel` and `gambas3-runtime` installed (Debian/Ubuntu/UOS). Note: the package is `gambas3-devel`, NOT `gambas3-dev-tools`. The skill itself is plain Markdown + Python scripts — no binaries, no network dependency at runtime.
+
+## Contact
+
+Author: woeoio — email: 215879458@qq.com
+
+Questions, bug reports, or feature requests about this skill are welcome.
 
 ## License
 
