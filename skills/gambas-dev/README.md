@@ -8,7 +8,8 @@ Gambas project files are plain text and its compiler is a command-line tool. An 
 
 ## What it covers
 
-- Environment detection (`gambas3-dev-tools`, `gbc3 -V`)
+- Environment detection (`gambas3-devel`, `gbc3 -V`)
+- From-scratch installation runbooks: full IDE (`install-full-ide.md`) and compiler-only/headless (`install-toolchain-only.md`), including UOS pinned-repo setup
 - `.project` fields, `Component=` declarations (one per line), version compatibility
 - `.form` grammar, controls, `MoveScaled`, companion `.class` event handlers
 - Gambas vs VB/VBA syntax differences
@@ -25,10 +26,10 @@ Gambas project files are plain text and its compiler is a command-line tool. An 
 The target machine needs Gambas CLI tools:
 
 ```bash
-sudo apt install gambas3-dev-tools gambas3-runtime
+sudo apt install gambas3-devel gambas3-runtime
 ```
 
-The GUI IDE is not required. Components are installed as `gambas3-gb-*` packages.
+The GUI IDE is not required. Components are installed as `gambas3-gb-*` packages. For UOS / a distro without gambas in its repo, or for installing the full IDE, see the runbooks in `references/install-*.md`.
 
 ## License
 

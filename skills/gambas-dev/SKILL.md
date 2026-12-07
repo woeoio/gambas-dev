@@ -3,7 +3,7 @@ name: gambas-dev
 slug: gambas-dev
 displayName: Gambas 开发
 description: "Create, edit, compile, run and debug Gambas BASIC projects headlessly from the command line. Use when working with Gambas projects (.project, .form, .class, .module), invoking gbc3/gba3/gbx3/gbi3, adding forms and controls, diagnosing compiler errors, or automating Gambas builds without the IDE."
-version: 1.0.0
+version: 1.0.1
 author: woeoio
 agent_created: true
 display_name: Gambas 开发
@@ -30,16 +30,16 @@ Gambas is a BASIC dialect and RAD environment on Linux. An AI agent can do nearl
 
 ## Environment check
 
-Before any real work, confirm the toolchain. On Debian/Ubuntu the tools live in `gambas3-dev-tools` plus `gambas3-runtime`:
+Before any real work, confirm the toolchain. On Debian/Ubuntu the compiler tools live in **`gambas3-devel`** (compiler/archiver/informer) and the interpreter in `gambas3-runtime`. Note: the package is `gambas3-devel`, NOT `gambas3-dev-tools` (which does not exist):
 
 ```bash
 gbc3 -V     # compiler; prints version like 3.18.0
 gbx3 -V     # interpreter
 gba3 -V     # archiver
-gbi3 -V     # introspection tool
+gbi3 -V     # component informer
 ```
 
-If a tool is missing, install `gambas3-dev-tools` (Debian/UOS) — do not assume the IDE is needed. Run `python scripts/gambas_doctor.py` for a combined report of tool availability and versions.
+If a tool is missing, install `gambas3-devel gambas3-runtime` — do not assume the IDE is needed. Run `python scripts/gambas_doctor.py` for a combined report of tool availability and versions. To install from scratch (full IDE, headless toolchain, or UOS pinned-repo setup), load `references/install-full-ide.md` or `references/install-toolchain-only.md` and follow the executable steps.
 
 ## Core workflow
 
@@ -67,6 +67,8 @@ If a tool is missing, install `gambas3-dev-tools` (Debian/UOS) — do not assume
 
 Load the relevant reference only when needed:
 
+- `references/install-full-ide.md` — executable runbook to install the complete Gambas 3 IDE from scratch: standard Debian/Ubuntu, UOS with pinned Debian repo, OBS for newer versions, desktop session vars, smoke test.
+- `references/install-toolchain-only.md` — executable runbook for a headless/CI compiler-only install (`gambas3-devel` + `gambas3-runtime`), UOS pinned-repo recipe, source build fallback, version verification.
 - `references/cli-reference.md` — exact flags for `gbc3` / `gba3` / `gbx3` / `gbi3`, and the build/run/introspect recipes.
 - `references/project-format.md` — `.project` fields, component declarations, version compatibility, source layout.
 - `references/form-format.md` — `.form` grammar, control blocks, geometry scaling, property syntax, how to add a control.

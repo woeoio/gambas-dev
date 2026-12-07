@@ -7,8 +7,10 @@ All commands run from the **project root** (the directory containing `.project`)
 On Debian/Ubuntu/UOS:
 
 ```bash
-sudo apt install gambas3-dev-tools gambas3-runtime
+sudo apt install gambas3-devel gambas3-runtime
 ```
+
+Note: the compiler package is `gambas3-devel` (contains `gbc3` / `gba3` / `gbi3`); `gambas3-dev-tools` does not exist. For UOS or a distro without gambas in its repo, follow `references/install-toolchain-only.md` (pinned Debian repo).
 
 The IDE (`gambas3-ide`) is **not** required for headless development. Component packages are named `gambas3-gb-*` (e.g. `gambas3-gb-net-curl` provides `gb.net.curl`). A component package installs its shared library into `/usr/lib/gambas3/` and its `.info`/`.list` into `/usr/share/gambas3/info/`.
 

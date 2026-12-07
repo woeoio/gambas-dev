@@ -35,7 +35,7 @@ def main():
     missing = [name for name in TOOLS if shutil.which(name) is None]
     if missing:
         print("\nMissing tools:", ", ".join(missing))
-        print("On Debian/Ubuntu/UOS: sudo apt install gambas3-dev-tools gambas3-runtime")
+        print("On Debian/Ubuntu/UOS: sudo apt install gambas3-devel gambas3-runtime")
     else:
         print("\nAll core tools present.")
 
