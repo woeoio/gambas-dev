@@ -1,13 +1,19 @@
 ---
 name: gambas-dev
+slug: gambas-dev
+displayName: Gambas 开发
 description: "Create, edit, compile, run and debug Gambas BASIC projects headlessly from the command line. Use when working with Gambas projects (.project, .form, .class, .module), invoking gbc3/gba3/gbx3/gbi3, adding forms and controls, diagnosing compiler errors, or automating Gambas builds without the IDE."
 version: 1.0.0
 author: woeoio
 agent_created: true
 display_name: Gambas 开发
 display_name_en: Gambas Development
+summary: 无头创建、编辑、编译、运行和调试 Gambas BASIC 项目，注册 gbc3 等 CLI 工具、编辑窗体控件、诊断编译错误，并给出官方文档速查。
 description_zh: 无头创建、编辑、编译、运行和调试 Gambas BASIC 项目；处理 .project/.form/.class 文件、调用 gbc3/gba3/gbx3、新增窗体与控件、诊断编译错误。
 description_en: Create, edit, compile, run and debug Gambas BASIC projects headlessly with gbc3/gba3/gbx3, edit .project/.form/.class files, add forms and controls, and diagnose compiler errors.
+license: MIT
+tags: [gambas, basic, linux, compiler, gbc3, ide-automation, form-design, headless]
+homepage: https://github.com/woeoio/gambas-dev
 ---
 
 # Gambas Development
