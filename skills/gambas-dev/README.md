@@ -31,6 +31,12 @@ sudo apt install gambas3-devel gambas3-runtime
 
 The GUI IDE is not required. Components are installed as `gambas3-gb-*` packages. For UOS / a distro without gambas in its repo, or for installing the full IDE, see the runbooks in `references/install-*.md`.
 
+## Contact
+
+Author: woeoio — email: 215879458@qq.com
+
+Questions, bug reports, or feature requests about this skill are welcome.
+
 ## License
 
 MIT

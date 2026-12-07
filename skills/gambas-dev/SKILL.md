@@ -3,8 +3,9 @@ name: gambas-dev
 slug: gambas-dev
 displayName: Gambas 开发
 description: "Create, edit, compile, run and debug Gambas BASIC projects headlessly from the command line. Use when working with Gambas projects (.project, .form, .class, .module), invoking gbc3/gba3/gbx3/gbi3, adding forms and controls, diagnosing compiler errors, or automating Gambas builds without the IDE."
-version: 1.0.1
+version: 1.0.2
 author: woeoio
+email: 215879458@qq.com
 agent_created: true
 display_name: Gambas 开发
 display_name_en: Gambas Development
